@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Profesional</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Mi Nombre</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#galeria">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="mascotas.html">Mascotas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="sobre-mi">
+            <h2>Sobre mí</h2>
+            
+            <img src="tu-foto.jpg" alt="Foto de perfil de Francisco" class="foto-perfil">
+
+            <p>Escribe aquí quién eres, qué estudias y cuáles son tus pasiones. Por ejemplo: "Soy estudiante de filosofía y entusiasta de la tecnología..."</p>
+        </section>
+
+        <section id="galeria">
+            <h2>Mis Proyectos / Fotos</h2>
+            <div class="contenedor-galeria">
+                <figure>
+                    <img src="proyecto1.jpg" alt="Descripción de la foto 1">
+                    <figcaption>Título o descripción corta de la imagen 1</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="proyecto2.jpg" alt="Descripción de la foto 2">
+                    <figcaption>Título o descripción corta de la imagen 2</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Si quieres trabajar conmigo o saludar, llena este formulario:</p>
+
+            <form action="#">
+                <div class="campo">
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" placeholder="Ej: Francisco Martínez" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">Tu correo:</label>
+                    <input type="email" id="email" placeholder="nombre@correo.com" required>
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>
+                </div>
+
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Creado por Francisco Martínez</p>
+    </footer>
+
+</body>
+</html>
