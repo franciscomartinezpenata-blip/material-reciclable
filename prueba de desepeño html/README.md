@@ -1,0 +1,1 @@
+First, we reused some code we had on GitHub so we could move forward with a fairly structured base; however, the first problem we faced was centering some h2 tags, Then, I added the background image and managed to position it and make it responsive. Subsequently, I tried to create a hamburger menu but didn't succeed, so I decided to finish the required texts instead.
